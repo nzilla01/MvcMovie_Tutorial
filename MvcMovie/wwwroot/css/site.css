@@ -1,0 +1,55 @@
+/* MvcMovie - Claude's Movie App custom styles */
+
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+/* =====================================================
+   Assignment Requirement: Improve form element styling
+   Add padding to all input, select, and textarea elements
+   so text is not jammed against the input element border.
+   ===================================================== */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="url"],
+input[type="tel"],
+input:not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+select,
+textarea,
+.form-control {
+    padding: 8px 12px;  /* Adds space so text is not jammed against the border */
+}
+
+/* Style the search/filter form on the movie listing */
+form p label {
+    margin-right: 4px;
+    font-weight: 500;
+}
+
+form p input[type="text"],
+form p select {
+    margin-right: 12px;
+}
+
+form p input[type="submit"] {
+    margin-right: 8px;
+}

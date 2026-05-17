@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+
+# SQLite database file (generated at runtime)
+*.db
+*.db-shm
+*.db-wal
+
+# VS/VSCode
+.vs/
+.vscode/
+*.user
+
+# macOS
+.DS_Store
+
+# Secrets
+appsettings.Development.json
